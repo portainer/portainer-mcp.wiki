@@ -1,0 +1,3412 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<title>portainer-mcp: Go Coverage Report</title>
+		<style>
+			body {
+				background: black;
+				color: rgb(80, 80, 80);
+			}
+			body, pre, #legend span {
+				font-family: Menlo, monospace;
+				font-weight: bold;
+			}
+			#topbar {
+				background: black;
+				position: fixed;
+				top: 0; left: 0; right: 0;
+				height: 42px;
+				border-bottom: 1px solid rgb(80, 80, 80);
+			}
+			#content {
+				margin-top: 50px;
+			}
+			#nav, #legend {
+				float: left;
+				margin-left: 10px;
+			}
+			#legend {
+				margin-top: 12px;
+			}
+			#nav {
+				margin-top: 10px;
+			}
+			#legend span {
+				margin: 0 5px;
+			}
+			.cov0 { color: rgb(192, 0, 0) }
+.cov1 { color: rgb(128, 128, 128) }
+.cov2 { color: rgb(116, 140, 131) }
+.cov3 { color: rgb(104, 152, 134) }
+.cov4 { color: rgb(92, 164, 137) }
+.cov5 { color: rgb(80, 176, 140) }
+.cov6 { color: rgb(68, 188, 143) }
+.cov7 { color: rgb(56, 200, 146) }
+.cov8 { color: rgb(44, 212, 149) }
+.cov9 { color: rgb(32, 224, 152) }
+.cov10 { color: rgb(20, 236, 155) }
+
+		</style>
+	</head>
+	<body>
+		<div id="topbar">
+			<div id="nav">
+				<select id="files">
+				
+				<option value="file0">github.com/portainer/portainer-mcp/cmd/portainer-mcp/mcp.go (0.0%)</option>
+				
+				<option value="file1">github.com/portainer/portainer-mcp/internal/mcp/access_group.go (90.4%)</option>
+				
+				<option value="file2">github.com/portainer/portainer-mcp/internal/mcp/docker.go (95.2%)</option>
+				
+				<option value="file3">github.com/portainer/portainer-mcp/internal/mcp/environment.go (89.1%)</option>
+				
+				<option value="file4">github.com/portainer/portainer-mcp/internal/mcp/group.go (89.7%)</option>
+				
+				<option value="file5">github.com/portainer/portainer-mcp/internal/mcp/schema.go (100.0%)</option>
+				
+				<option value="file6">github.com/portainer/portainer-mcp/internal/mcp/server.go (87.5%)</option>
+				
+				<option value="file7">github.com/portainer/portainer-mcp/internal/mcp/settings.go (77.8%)</option>
+				
+				<option value="file8">github.com/portainer/portainer-mcp/internal/mcp/stack.go (88.5%)</option>
+				
+				<option value="file9">github.com/portainer/portainer-mcp/internal/mcp/tag.go (80.0%)</option>
+				
+				<option value="file10">github.com/portainer/portainer-mcp/internal/mcp/team.go (87.0%)</option>
+				
+				<option value="file11">github.com/portainer/portainer-mcp/internal/mcp/user.go (84.0%)</option>
+				
+				<option value="file12">github.com/portainer/portainer-mcp/internal/mcp/utils.go (100.0%)</option>
+				
+				<option value="file13">github.com/portainer/portainer-mcp/internal/tooldef/tooldef.go (100.0%)</option>
+				
+				<option value="file14">github.com/portainer/portainer-mcp/pkg/portainer/client/access_group.go (100.0%)</option>
+				
+				<option value="file15">github.com/portainer/portainer-mcp/pkg/portainer/client/client.go (100.0%)</option>
+				
+				<option value="file16">github.com/portainer/portainer-mcp/pkg/portainer/client/docker.go (100.0%)</option>
+				
+				<option value="file17">github.com/portainer/portainer-mcp/pkg/portainer/client/environment.go (100.0%)</option>
+				
+				<option value="file18">github.com/portainer/portainer-mcp/pkg/portainer/client/group.go (100.0%)</option>
+				
+				<option value="file19">github.com/portainer/portainer-mcp/pkg/portainer/client/settings.go (100.0%)</option>
+				
+				<option value="file20">github.com/portainer/portainer-mcp/pkg/portainer/client/stack.go (100.0%)</option>
+				
+				<option value="file21">github.com/portainer/portainer-mcp/pkg/portainer/client/tag.go (100.0%)</option>
+				
+				<option value="file22">github.com/portainer/portainer-mcp/pkg/portainer/client/team.go (100.0%)</option>
+				
+				<option value="file23">github.com/portainer/portainer-mcp/pkg/portainer/client/user.go (100.0%)</option>
+				
+				<option value="file24">github.com/portainer/portainer-mcp/pkg/portainer/client/version.go (100.0%)</option>
+				
+				<option value="file25">github.com/portainer/portainer-mcp/pkg/portainer/models/access_group.go (100.0%)</option>
+				
+				<option value="file26">github.com/portainer/portainer-mcp/pkg/portainer/models/access_policy.go (100.0%)</option>
+				
+				<option value="file27">github.com/portainer/portainer-mcp/pkg/portainer/models/environment.go (100.0%)</option>
+				
+				<option value="file28">github.com/portainer/portainer-mcp/pkg/portainer/models/group.go (100.0%)</option>
+				
+				<option value="file29">github.com/portainer/portainer-mcp/pkg/portainer/models/settings.go (100.0%)</option>
+				
+				<option value="file30">github.com/portainer/portainer-mcp/pkg/portainer/models/stack.go (100.0%)</option>
+				
+				<option value="file31">github.com/portainer/portainer-mcp/pkg/portainer/models/tag.go (100.0%)</option>
+				
+				<option value="file32">github.com/portainer/portainer-mcp/pkg/portainer/models/team.go (100.0%)</option>
+				
+				<option value="file33">github.com/portainer/portainer-mcp/pkg/portainer/models/user.go (100.0%)</option>
+				
+				<option value="file34">github.com/portainer/portainer-mcp/pkg/portainer/utils/utils.go (100.0%)</option>
+				
+				<option value="file35">github.com/portainer/portainer-mcp/pkg/toolgen/param.go (100.0%)</option>
+				
+				<option value="file36">github.com/portainer/portainer-mcp/pkg/toolgen/yaml.go (100.0%)</option>
+				
+				<option value="file37">github.com/portainer/portainer-mcp/tests/integration/containers/portainer.go (73.2%)</option>
+				
+				<option value="file38">github.com/portainer/portainer-mcp/tests/integration/helpers/test_env.go (90.9%)</option>
+				
+				</select>
+			</div>
+			<div id="legend">
+				<span>not tracked</span>
+			
+				<span class="cov0">not covered</span>
+				<span class="cov8">covered</span>
+			
+			</div>
+		</div>
+		<div id="content">
+		
+		<pre class="file" id="file0" style="display: none">package main
+
+import (
+        "flag"
+
+        "github.com/portainer/portainer-mcp/internal/mcp"
+        "github.com/portainer/portainer-mcp/internal/tooldef"
+        "github.com/rs/zerolog/log"
+)
+
+const defaultToolsPath = "tools.yaml"
+
+var (
+        Version   string
+        BuildDate string
+        Commit    string
+)
+
+func main() <span class="cov0" title="0">{
+        log.Info().
+                Str("version", Version).
+                Str("build-date", BuildDate).
+                Str("commit", Commit).
+                Msg("Portainer MCP server")
+
+        serverFlag := flag.String("server", "", "The Portainer server URL")
+        tokenFlag := flag.String("token", "", "The authentication token for the Portainer server")
+        toolsFlag := flag.String("tools", "", "The path to the tools YAML file")
+        readOnlyFlag := flag.Bool("read-only", false, "Run in read-only mode")
+        flag.Parse()
+
+        if *serverFlag == "" || *tokenFlag == "" </span><span class="cov0" title="0">{
+                log.Fatal().Msg("Both -server and -token flags are required")
+        }</span>
+
+        <span class="cov0" title="0">toolsPath := *toolsFlag
+        if toolsPath == "" </span><span class="cov0" title="0">{
+                toolsPath = defaultToolsPath
+        }</span>
+
+        // We first check if the tools.yaml file exists
+        // We'll create it from the embedded version if it doesn't exist
+        <span class="cov0" title="0">exists, err := tooldef.CreateToolsFileIfNotExists(toolsPath)
+        if err != nil </span><span class="cov0" title="0">{
+                log.Fatal().Err(err).Msg("failed to create tools.yaml file")
+        }</span>
+
+        <span class="cov0" title="0">if exists </span><span class="cov0" title="0">{
+                log.Info().Msg("using existing tools.yaml file")
+        }</span> else<span class="cov0" title="0"> {
+                log.Info().Msg("created tools.yaml file")
+        }</span>
+
+        <span class="cov0" title="0">log.Info().
+                Str("portainer-host", *serverFlag).
+                Str("tools-path", toolsPath).
+                Bool("read-only", *readOnlyFlag).
+                Msg("starting MCP server")
+
+        server, err := mcp.NewPortainerMCPServer(*serverFlag, *tokenFlag, toolsPath, mcp.WithReadOnly(*readOnlyFlag))
+        if err != nil </span><span class="cov0" title="0">{
+                log.Fatal().Err(err).Msg("failed to create server")
+        }</span>
+
+        <span class="cov0" title="0">server.AddEnvironmentFeatures()
+        server.AddEnvironmentGroupFeatures()
+        server.AddTagFeatures()
+        server.AddStackFeatures()
+        server.AddSettingsFeatures()
+        server.AddUserFeatures()
+        server.AddTeamFeatures()
+        server.AddAccessGroupFeatures()
+        server.AddDockerProxyFeatures()
+
+        err = server.Start()
+        if err != nil </span><span class="cov0" title="0">{
+                log.Fatal().Err(err).Msg("failed to start server")
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file1" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddAccessGroupFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListAccessGroups, s.HandleGetAccessGroups())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolCreateAccessGroup, s.HandleCreateAccessGroup())
+                s.addToolIfExists(ToolUpdateAccessGroupName, s.HandleUpdateAccessGroupName())
+                s.addToolIfExists(ToolUpdateAccessGroupUserAccesses, s.HandleUpdateAccessGroupUserAccesses())
+                s.addToolIfExists(ToolUpdateAccessGroupTeamAccesses, s.HandleUpdateAccessGroupTeamAccesses())
+                s.addToolIfExists(ToolAddEnvironmentToAccessGroup, s.HandleAddEnvironmentToAccessGroup())
+                s.addToolIfExists(ToolRemoveEnvironmentFromAccessGroup, s.HandleRemoveEnvironmentFromAccessGroup())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleGetAccessGroups() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                accessGroups, err := s.cli.GetAccessGroups()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get access groups: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(accessGroups)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal access groups: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleCreateAccessGroup() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentIds, err := parser.GetArrayOfIntegers("environmentIds", false)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">groupID, err := s.cli.CreateAccessGroup(name, environmentIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to create access group: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(fmt.Sprintf("Access group created successfully with ID: %d", groupID)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateAccessGroupName() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateAccessGroupName(id, name)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update access group name: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Access group name updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateAccessGroupUserAccesses() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">userAccesses, err := parser.GetArrayOfObjects("userAccesses", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">userAccessesMap, err := parseAccessMap(userAccesses)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid user accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateAccessGroupUserAccesses(id, userAccessesMap)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update access group user accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Access group user accesses updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateAccessGroupTeamAccesses() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">teamAccesses, err := parser.GetArrayOfObjects("teamAccesses", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">teamAccessesMap, err := parseAccessMap(teamAccesses)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid team accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateAccessGroupTeamAccesses(id, teamAccessesMap)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update access group team accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Access group team accesses updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleAddEnvironmentToAccessGroup() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentId, err := parser.GetInt("environmentId", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.AddEnvironmentToAccessGroup(id, environmentId)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to add environment to access group: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment added to access group successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleRemoveEnvironmentFromAccessGroup() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentId, err := parser.GetInt("environmentId", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.RemoveEnvironmentFromAccessGroup(id, environmentId)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to remove environment from access group: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment removed from access group successfully"), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file2" style="display: none">package mcp
+
+import (
+        "context"
+        "fmt"
+        "io"
+        "strings"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddDockerProxyFeatures() <span class="cov0" title="0">{
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolDockerProxy, s.HandleDockerProxy())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleDockerProxy() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                environmentId, err := parser.GetInt("environmentId", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">method, err := parser.GetString("method", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+                <span class="cov8" title="1">if !isValidHTTPMethod(method) </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid method: %s", method)
+                }</span>
+
+                <span class="cov8" title="1">dockerAPIPath, err := parser.GetString("dockerAPIPath", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+                <span class="cov8" title="1">if !strings.HasPrefix(dockerAPIPath, "/") </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("dockerAPIPath must start with a leading slash")
+                }</span>
+
+                <span class="cov8" title="1">queryParams, err := parser.GetArrayOfObjects("queryParams", false)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+                <span class="cov8" title="1">queryParamsMap, err := parseKeyValueMap(queryParams)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid query params: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">headers, err := parser.GetArrayOfObjects("headers", false)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+                <span class="cov8" title="1">headersMap, err := parseKeyValueMap(headers)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid headers: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">body, err := parser.GetString("body", false)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">opts := models.DockerProxyRequestOptions{
+                        EnvironmentID: environmentId,
+                        Path:          dockerAPIPath,
+                        Method:        method,
+                        QueryParams:   queryParamsMap,
+                        Headers:       headersMap,
+                }
+
+                if body != "" </span><span class="cov8" title="1">{
+                        opts.Body = strings.NewReader(body)
+                }</span>
+
+                <span class="cov8" title="1">response, err := s.cli.ProxyDockerRequest(opts)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to send Docker API request: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">responseBody, err := io.ReadAll(response.Body)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to read Docker API response: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(responseBody)), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file3" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddEnvironmentFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListEnvironments, s.HandleGetEnvironments())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolUpdateEnvironmentTags, s.HandleUpdateEnvironmentTags())
+                s.addToolIfExists(ToolUpdateEnvironmentUserAccesses, s.HandleUpdateEnvironmentUserAccesses())
+                s.addToolIfExists(ToolUpdateEnvironmentTeamAccesses, s.HandleUpdateEnvironmentTeamAccesses())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleGetEnvironments() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                environments, err := s.cli.GetEnvironments()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get environments: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(environments)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal environments: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateEnvironmentTags() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">tagIds, err := parser.GetArrayOfIntegers("tagIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateEnvironmentTags(id, tagIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update environment tags: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment tags updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateEnvironmentUserAccesses() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">userAccesses, err := parser.GetArrayOfObjects("userAccesses", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">userAccessesMap, err := parseAccessMap(userAccesses)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid user accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateEnvironmentUserAccesses(id, userAccessesMap)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update environment user accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment user accesses updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateEnvironmentTeamAccesses() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">teamAccesses, err := parser.GetArrayOfObjects("teamAccesses", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">teamAccessesMap, err := parseAccessMap(teamAccesses)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid team accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateEnvironmentTeamAccesses(id, teamAccessesMap)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update environment team accesses: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment team accesses updated successfully"), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file4" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddEnvironmentGroupFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListEnvironmentGroups, s.HandleGetEnvironmentGroups())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolCreateEnvironmentGroup, s.HandleCreateEnvironmentGroup())
+                s.addToolIfExists(ToolUpdateEnvironmentGroupName, s.HandleUpdateEnvironmentGroupName())
+                s.addToolIfExists(ToolUpdateEnvironmentGroupEnvironments, s.HandleUpdateEnvironmentGroupEnvironments())
+                s.addToolIfExists(ToolUpdateEnvironmentGroupTags, s.HandleUpdateEnvironmentGroupTags())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleGetEnvironmentGroups() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                edgeGroups, err := s.cli.GetEnvironmentGroups()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get environment groups: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(edgeGroups)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal environment groups: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleCreateEnvironmentGroup() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentIds, err := parser.GetArrayOfIntegers("environmentIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">id, err := s.cli.CreateEnvironmentGroup(name, environmentIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("error creating environment group. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(fmt.Sprintf("Environment group created successfully with ID: %d", id)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateEnvironmentGroupName() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateEnvironmentGroupName(id, name)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update environment group name: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment group name updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateEnvironmentGroupEnvironments() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentIds, err := parser.GetArrayOfIntegers("environmentIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateEnvironmentGroupEnvironments(id, name, environmentIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update environment group environments: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment group environments updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateEnvironmentGroupTags() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">tagIds, err := parser.GetArrayOfIntegers("tagIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateEnvironmentGroupTags(id, name, tagIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update environment group tags: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Environment group tags updated successfully"), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file5" style="display: none">package mcp
+
+import "slices"
+
+// Tool names as defined in the YAML file
+const (
+        ToolCreateEnvironmentGroup             = "createEnvironmentGroup"
+        ToolListEnvironmentGroups              = "listEnvironmentGroups"
+        ToolUpdateEnvironmentGroup             = "updateEnvironmentGroup"
+        ToolCreateAccessGroup                  = "createAccessGroup"
+        ToolListAccessGroups                   = "listAccessGroups"
+        ToolUpdateAccessGroup                  = "updateAccessGroup"
+        ToolAddEnvironmentToAccessGroup        = "addEnvironmentToAccessGroup"
+        ToolRemoveEnvironmentFromAccessGroup   = "removeEnvironmentFromAccessGroup"
+        ToolListEnvironments                   = "listEnvironments"
+        ToolUpdateEnvironment                  = "updateEnvironment"
+        ToolGetStackFile                       = "getStackFile"
+        ToolCreateStack                        = "createStack"
+        ToolListStacks                         = "listStacks"
+        ToolUpdateStack                        = "updateStack"
+        ToolCreateEnvironmentTag               = "createEnvironmentTag"
+        ToolListEnvironmentTags                = "listEnvironmentTags"
+        ToolCreateTeam                         = "createTeam"
+        ToolListTeams                          = "listTeams"
+        ToolUpdateTeamName                     = "updateTeamName"
+        ToolUpdateTeamMembers                  = "updateTeamMembers"
+        ToolListUsers                          = "listUsers"
+        ToolUpdateUserRole                     = "updateUserRole"
+        ToolGetSettings                        = "getSettings"
+        ToolUpdateAccessGroupName              = "updateAccessGroupName"
+        ToolUpdateAccessGroupUserAccesses      = "updateAccessGroupUserAccesses"
+        ToolUpdateAccessGroupTeamAccesses      = "updateAccessGroupTeamAccesses"
+        ToolUpdateEnvironmentTags              = "updateEnvironmentTags"
+        ToolUpdateEnvironmentUserAccesses      = "updateEnvironmentUserAccesses"
+        ToolUpdateEnvironmentTeamAccesses      = "updateEnvironmentTeamAccesses"
+        ToolUpdateEnvironmentGroupName         = "updateEnvironmentGroupName"
+        ToolUpdateEnvironmentGroupEnvironments = "updateEnvironmentGroupEnvironments"
+        ToolUpdateEnvironmentGroupTags         = "updateEnvironmentGroupTags"
+        ToolDockerProxy                        = "dockerProxy"
+)
+
+// Access levels for users and teams
+const (
+        // AccessLevelEnvironmentAdmin represents the environment administrator access level
+        AccessLevelEnvironmentAdmin = "environment_administrator"
+        // AccessLevelHelpdeskUser represents the helpdesk user access level
+        AccessLevelHelpdeskUser = "helpdesk_user"
+        // AccessLevelStandardUser represents the standard user access level
+        AccessLevelStandardUser = "standard_user"
+        // AccessLevelReadonlyUser represents the readonly user access level
+        AccessLevelReadonlyUser = "readonly_user"
+        // AccessLevelOperatorUser represents the operator user access level
+        AccessLevelOperatorUser = "operator_user"
+)
+
+// User roles
+const (
+        // UserRoleAdmin represents an admin user role
+        UserRoleAdmin = "admin"
+        // UserRoleUser represents a regular user role
+        UserRoleUser = "user"
+        // UserRoleEdgeAdmin represents an edge admin user role
+        UserRoleEdgeAdmin = "edge_admin"
+)
+
+// All available access levels
+var AllAccessLevels = []string{
+        AccessLevelEnvironmentAdmin,
+        AccessLevelHelpdeskUser,
+        AccessLevelStandardUser,
+        AccessLevelReadonlyUser,
+        AccessLevelOperatorUser,
+}
+
+// All available user roles
+var AllUserRoles = []string{
+        UserRoleAdmin,
+        UserRoleUser,
+        UserRoleEdgeAdmin,
+}
+
+// isValidAccessLevel checks if a given string is a valid access level
+func isValidAccessLevel(access string) bool <span class="cov8" title="1">{
+        return slices.Contains(AllAccessLevels, access)
+}</span>
+
+// isValidUserRole checks if a given string is a valid user role
+func isValidUserRole(role string) bool <span class="cov8" title="1">{
+        return slices.Contains(AllUserRoles, role)
+}</span>
+</pre>
+		
+		<pre class="file" id="file6" style="display: none">package mcp
+
+import (
+        "fmt"
+        "log"
+        "net/http"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/portainer/client"
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+const (
+        // MinimumToolsVersion is the minimum supported version of the tools.yaml file
+        MinimumToolsVersion = "1.0"
+        // SupportedPortainerVersion is the version of Portainer that is supported by this tool
+        SupportedPortainerVersion = "2.28.1"
+)
+
+// PortainerClient defines the interface for the wrapper client used by the MCP server
+type PortainerClient interface {
+        // Tag methods
+        GetEnvironmentTags() ([]models.EnvironmentTag, error)
+        CreateEnvironmentTag(name string) (int, error)
+
+        // Environment methods
+        GetEnvironments() ([]models.Environment, error)
+        UpdateEnvironmentTags(id int, tagIds []int) error
+        UpdateEnvironmentUserAccesses(id int, userAccesses map[int]string) error
+        UpdateEnvironmentTeamAccesses(id int, teamAccesses map[int]string) error
+
+        // Environment Group methods
+        GetEnvironmentGroups() ([]models.Group, error)
+        CreateEnvironmentGroup(name string, environmentIds []int) (int, error)
+        UpdateEnvironmentGroupName(id int, name string) error
+        UpdateEnvironmentGroupEnvironments(id int, name string, environmentIds []int) error
+        UpdateEnvironmentGroupTags(id int, name string, tagIds []int) error
+
+        // Access Group methods
+        GetAccessGroups() ([]models.AccessGroup, error)
+        CreateAccessGroup(name string, environmentIds []int) (int, error)
+        UpdateAccessGroupName(id int, name string) error
+        UpdateAccessGroupUserAccesses(id int, userAccesses map[int]string) error
+        UpdateAccessGroupTeamAccesses(id int, teamAccesses map[int]string) error
+        AddEnvironmentToAccessGroup(id int, environmentId int) error
+        RemoveEnvironmentFromAccessGroup(id int, environmentId int) error
+
+        // Stack methods
+        GetStacks() ([]models.Stack, error)
+        GetStackFile(id int) (string, error)
+        CreateStack(name string, file string, environmentGroupIds []int) (int, error)
+        UpdateStack(id int, file string, environmentGroupIds []int) error
+
+        // Team methods
+        CreateTeam(name string) (int, error)
+        GetTeams() ([]models.Team, error)
+        UpdateTeamName(id int, name string) error
+        UpdateTeamMembers(id int, userIds []int) error
+
+        // User methods
+        GetUsers() ([]models.User, error)
+        UpdateUserRole(id int, role string) error
+
+        // Settings methods
+        GetSettings() (models.PortainerSettings, error)
+
+        // Version methods
+        GetVersion() (string, error)
+
+        // Docker Proxy methods
+        ProxyDockerRequest(opts models.DockerProxyRequestOptions) (*http.Response, error)
+}
+
+// PortainerMCPServer is the main server that handles MCP protocol communication
+// with AI assistants and translates them into Portainer API calls.
+type PortainerMCPServer struct {
+        srv      *server.MCPServer
+        cli      PortainerClient
+        tools    map[string]mcp.Tool
+        readOnly bool
+}
+
+// ServerOption is a function that configures the server
+type ServerOption func(*serverOptions)
+
+// serverOptions contains all configurable options for the server
+type serverOptions struct {
+        client   PortainerClient
+        readOnly bool
+}
+
+// WithClient sets a custom client for the server.
+// This is primarily used for testing to inject mock clients.
+func WithClient(client PortainerClient) ServerOption <span class="cov8" title="1">{
+        return func(opts *serverOptions) </span><span class="cov8" title="1">{
+                opts.client = client
+        }</span>
+}
+
+// WithReadOnly sets the server to read-only mode.
+// This will prevent the server from registering write tools.
+func WithReadOnly(readOnly bool) ServerOption <span class="cov0" title="0">{
+        return func(opts *serverOptions) </span><span class="cov0" title="0">{
+                opts.readOnly = readOnly
+        }</span>
+}
+
+// NewPortainerMCPServer creates a new Portainer MCP server.
+//
+// This server provides an implementation of the MCP protocol for Portainer,
+// allowing AI assistants to interact with Portainer through a structured API.
+//
+// Parameters:
+//   - serverURL: The base URL of the Portainer server (e.g., "https://portainer.example.com")
+//   - token: The API token for authenticating with the Portainer server
+//   - toolsPath: Path to the tools.yaml file that defines the available MCP tools
+//   - options: Optional functional options for customizing server behavior (e.g., WithClient)
+//
+// Returns:
+//   - A configured PortainerMCPServer instance ready to be started
+//   - An error if initialization fails
+//
+// Possible errors:
+//   - Failed to load tools from the specified path
+//   - Failed to communicate with the Portainer server
+//   - Incompatible Portainer server version
+func NewPortainerMCPServer(serverURL, token, toolsPath string, options ...ServerOption) (*PortainerMCPServer, error) <span class="cov8" title="1">{
+        opts := &amp;serverOptions{}
+
+        for _, option := range options </span><span class="cov8" title="1">{
+                option(opts)
+        }</span>
+
+        <span class="cov8" title="1">tools, err := toolgen.LoadToolsFromYAML(toolsPath, MinimumToolsVersion)
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to load tools: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">var portainerClient PortainerClient
+        if opts.client != nil </span><span class="cov8" title="1">{
+                portainerClient = opts.client
+        }</span> else<span class="cov8" title="1"> {
+                portainerClient = client.NewPortainerClient(serverURL, token, client.WithSkipTLSVerify(true))
+        }</span>
+
+        <span class="cov8" title="1">version, err := portainerClient.GetVersion()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to get Portainer server version: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">if version != SupportedPortainerVersion </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("unsupported Portainer server version: %s, only version %s is supported", version, SupportedPortainerVersion)
+        }</span>
+
+        <span class="cov8" title="1">return &amp;PortainerMCPServer{
+                srv: server.NewMCPServer(
+                        "Portainer MCP Server",
+                        "0.1.0",
+                        server.WithResourceCapabilities(true, true),
+                        server.WithLogging(),
+                ),
+                cli:      portainerClient,
+                tools:    tools,
+                readOnly: opts.readOnly,
+        }, nil</span>
+}
+
+// Start begins listening for MCP protocol messages on standard input/output.
+// This is a blocking call that will run until the connection is closed.
+func (s *PortainerMCPServer) Start() error <span class="cov0" title="0">{
+        return server.ServeStdio(s.srv)
+}</span>
+
+// addToolIfExists adds a tool to the server if it exists in the tools map
+func (s *PortainerMCPServer) addToolIfExists(toolName string, handler server.ToolHandlerFunc) <span class="cov8" title="1">{
+        if tool, exists := s.tools[toolName]; exists </span><span class="cov8" title="1">{
+                s.srv.AddTool(tool, handler)
+        }</span> else<span class="cov8" title="1"> {
+                log.Printf("Tool %s not found, will not be registered for MCP usage", toolName)
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file7" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+)
+
+func (s *PortainerMCPServer) AddSettingsFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolGetSettings, s.HandleGetSettings())
+}</span>
+
+func (s *PortainerMCPServer) HandleGetSettings() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                settings, err := s.cli.GetSettings()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get settings: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(settings)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal settings: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file8" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddStackFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListStacks, s.HandleGetStacks())
+        s.addToolIfExists(ToolGetStackFile, s.HandleGetStackFile())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolCreateStack, s.HandleCreateStack())
+                s.addToolIfExists(ToolUpdateStack, s.HandleUpdateStack())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleGetStacks() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                stacks, err := s.cli.GetStacks()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get stacks: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(stacks)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal stacks: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleGetStackFile() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">content, err := s.cli.GetStackFile(id)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get stack file. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(content), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleCreateStack() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">file, err := parser.GetString("file", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentGroupIds, err := parser.GetArrayOfIntegers("environmentGroupIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">id, err := s.cli.CreateStack(name, file, environmentGroupIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("error creating stack. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(fmt.Sprintf("Stack created successfully with ID: %d", id)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateStack() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">file, err := parser.GetString("file", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">environmentGroupIds, err := parser.GetArrayOfIntegers("environmentGroupIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateStack(id, file, environmentGroupIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("error updating stack. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Stack updated successfully"), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file9" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddTagFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListEnvironmentTags, s.HandleGetEnvironmentTags())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolCreateEnvironmentTag, s.HandleCreateEnvironmentTag())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleGetEnvironmentTags() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                environmentTags, err := s.cli.GetEnvironmentTags()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get environment tags: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(environmentTags)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal environment tags: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleCreateEnvironmentTag() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">id, err := s.cli.CreateEnvironmentTag(name)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("error creating environment tag. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(fmt.Sprintf("Environment tag created successfully with ID: %d", id)), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file10" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddTeamFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListTeams, s.HandleGetTeams())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolCreateTeam, s.HandleCreateTeam())
+                s.addToolIfExists(ToolUpdateTeamName, s.HandleUpdateTeamName())
+                s.addToolIfExists(ToolUpdateTeamMembers, s.HandleUpdateTeamMembers())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleCreateTeam() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">id, err := s.cli.CreateTeam(name)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to create team: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(fmt.Sprintf("Team created successfully with ID: %d", id)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleGetTeams() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                teams, err := s.cli.GetTeams()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get teams: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(teams)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal teams: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateTeamName() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">name, err := parser.GetString("name", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateTeamName(id, name)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update team. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Team updated successfully"), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateTeamMembers() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">userIds, err := parser.GetArrayOfIntegers("userIds", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateTeamMembers(id, userIds)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to update team members. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("Team members updated successfully"), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file11" style="display: none">package mcp
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "github.com/mark3labs/mcp-go/server"
+        "github.com/portainer/portainer-mcp/pkg/toolgen"
+)
+
+func (s *PortainerMCPServer) AddUserFeatures() <span class="cov0" title="0">{
+        s.addToolIfExists(ToolListUsers, s.HandleGetUsers())
+
+        if !s.readOnly </span><span class="cov0" title="0">{
+                s.addToolIfExists(ToolUpdateUserRole, s.HandleUpdateUserRole())
+        }</span>
+}
+
+func (s *PortainerMCPServer) HandleGetUsers() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                users, err := s.cli.GetUsers()
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to get users: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">data, err := json.Marshal(users)
+                if err != nil </span><span class="cov0" title="0">{
+                        return nil, fmt.Errorf("failed to marshal users: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText(string(data)), nil</span>
+        }
+}
+
+func (s *PortainerMCPServer) HandleUpdateUserRole() server.ToolHandlerFunc <span class="cov8" title="1">{
+        return func(ctx context.Context, request mcp.CallToolRequest) (*mcp.CallToolResult, error) </span><span class="cov8" title="1">{
+                parser := toolgen.NewParameterParser(request)
+
+                id, err := parser.GetInt("id", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">role, err := parser.GetString("role", true)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, err
+                }</span>
+
+                <span class="cov8" title="1">if !isValidUserRole(role) </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid role %s: must be one of: %v", role, AllUserRoles)
+                }</span>
+
+                <span class="cov8" title="1">err = s.cli.UpdateUserRole(id, role)
+                if err != nil </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("error updating user. Error: %w", err)
+                }</span>
+
+                <span class="cov8" title="1">return mcp.NewToolResultText("User updated successfully"), nil</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file12" style="display: none">package mcp
+
+import (
+        "fmt"
+        "slices"
+
+        "github.com/mark3labs/mcp-go/mcp"
+)
+
+// parseAccessMap parses access entries from an array of objects and returns a map of ID to access level
+func parseAccessMap(entries []any) (map[int]string, error) <span class="cov8" title="1">{
+        accessMap := map[int]string{}
+
+        for _, entry := range entries </span><span class="cov8" title="1">{
+                entryMap, ok := entry.(map[string]any)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid access entry: %v", entry)
+                }</span>
+
+                <span class="cov8" title="1">id, ok := entryMap["id"].(float64)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid ID: %v", entryMap["id"])
+                }</span>
+
+                <span class="cov8" title="1">access, ok := entryMap["access"].(string)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid access: %v", entryMap["access"])
+                }</span>
+
+                <span class="cov8" title="1">if !isValidAccessLevel(access) </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid access level: %s", access)
+                }</span>
+
+                <span class="cov8" title="1">accessMap[int(id)] = access</span>
+        }
+
+        <span class="cov8" title="1">return accessMap, nil</span>
+}
+
+// parseKeyValueMap parses a slice of map[string]any into a map[string]string,
+// expecting each map to have "key" and "value" string fields.
+func parseKeyValueMap(items []any) (map[string]string, error) <span class="cov8" title="1">{
+        resultMap := map[string]string{}
+
+        for _, item := range items </span><span class="cov8" title="1">{
+                itemMap, ok := item.(map[string]any)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid item: %v", item)
+                }</span>
+
+                <span class="cov8" title="1">key, ok := itemMap["key"].(string)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid key: %v", itemMap["key"])
+                }</span>
+
+                <span class="cov8" title="1">value, ok := itemMap["value"].(string)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("invalid value: %v", itemMap["value"])
+                }</span>
+
+                <span class="cov8" title="1">resultMap[key] = value</span>
+        }
+
+        <span class="cov8" title="1">return resultMap, nil</span>
+}
+
+func isValidHTTPMethod(method string) bool <span class="cov8" title="1">{
+        validMethods := []string{"GET", "POST", "PUT", "DELETE", "HEAD"}
+        return slices.Contains(validMethods, method)
+}</span>
+
+// CreateMCPRequest creates a new MCP tool request with the given arguments
+func CreateMCPRequest(args map[string]any) mcp.CallToolRequest <span class="cov8" title="1">{
+        return mcp.CallToolRequest{
+                Params: struct {
+                        Name      string         `json:"name"`
+                        Arguments map[string]any `json:"arguments,omitempty"`
+                        Meta      *struct {
+                                ProgressToken mcp.ProgressToken `json:"progressToken,omitempty"`
+                        } `json:"_meta,omitempty"`
+                }{
+                        Arguments: args,
+                },
+        }
+}</span>
+</pre>
+		
+		<pre class="file" id="file13" style="display: none">package tooldef
+
+import (
+        _ "embed"
+        "os"
+)
+
+//go:embed tools.yaml
+var ToolsFile []byte
+
+// CreateToolsFileIfNotExists creates the tools.yaml file if it doesn't exist
+// It returns true if the file already exists, false if it was created or an error occurred
+func CreateToolsFileIfNotExists(path string) (bool, error) <span class="cov8" title="1">{
+        if _, err := os.Stat(path); os.IsNotExist(err) </span><span class="cov8" title="1">{
+                err = os.WriteFile(path, ToolsFile, 0644)
+                if err != nil </span><span class="cov8" title="1">{
+                        return false, err
+                }</span>
+                <span class="cov8" title="1">return false, nil</span>
+        }
+        <span class="cov8" title="1">return true, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file14" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+// GetAccessGroups retrieves all access groups from the Portainer server.
+// Access groups are the equivalent of Endpoint Groups in Portainer.
+//
+// Returns:
+//   - A slice of AccessGroup objects
+//   - An error if the operation fails
+func (c *PortainerClient) GetAccessGroups() ([]models.AccessGroup, error) <span class="cov8" title="1">{
+        groups, err := c.cli.ListEndpointGroups()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov8" title="1">endpoints, err := c.cli.ListEndpoints()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov8" title="1">accessGroups := make([]models.AccessGroup, len(groups))
+        for i, group := range groups </span><span class="cov8" title="1">{
+                accessGroups[i] = models.ConvertEndpointGroupToAccessGroup(group, endpoints)
+        }</span>
+
+        <span class="cov8" title="1">return accessGroups, nil</span>
+}
+
+// CreateAccessGroup creates a new access group in Portainer.
+//
+// Parameters:
+//   - name: The name of the access group
+//   - environmentIds: The IDs of the environments that are part of the access group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) CreateAccessGroup(name string, environmentIds []int) (int, error) <span class="cov8" title="1">{
+        groupID, err := c.cli.CreateEndpointGroup(name, utils.IntToInt64Slice(environmentIds))
+        if err != nil </span><span class="cov8" title="1">{
+                return 0, fmt.Errorf("failed to create access group: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return int(groupID), nil</span>
+}
+
+// UpdateAccessGroupName updates the name of an existing access group in Portainer.
+//
+// Parameters:
+//   - id: The ID of the access group
+//   - name: The new name for the access group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateAccessGroupName(id int, name string) error <span class="cov8" title="1">{
+        err := c.cli.UpdateEndpointGroup(int64(id), &amp;name, nil, nil)
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update access group name: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// UpdateAccessGroupUserAccesses updates the user access policies of an existing access group in Portainer.
+//
+// Parameters:
+//   - id: The ID of the access group
+//   - userAccesses: Map of user IDs to their access level
+//
+// Valid access levels are:
+//   - environment_administrator
+//   - helpdesk_user
+//   - standard_user
+//   - readonly_user
+//   - operator_user
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateAccessGroupUserAccesses(id int, userAccesses map[int]string) error <span class="cov8" title="1">{
+        uac := utils.IntToInt64Map(userAccesses)
+        err := c.cli.UpdateEndpointGroup(int64(id), nil, &amp;uac, nil)
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update access group user accesses: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// UpdateAccessGroupTeamAccesses updates the team access policies of an existing access group in Portainer.
+//
+// Parameters:
+//   - id: The ID of the access group
+//   - teamAccesses: Map of team IDs to their access level
+//
+// Valid access levels are:
+//   - environment_administrator
+//   - helpdesk_user
+//   - standard_user
+//   - readonly_user
+//   - operator_user
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateAccessGroupTeamAccesses(id int, teamAccesses map[int]string) error <span class="cov8" title="1">{
+        tac := utils.IntToInt64Map(teamAccesses)
+        err := c.cli.UpdateEndpointGroup(int64(id), nil, nil, &amp;tac)
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update access group team accesses: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// AddEnvironmentToAccessGroup adds an environment to an access group
+//
+// Parameters:
+//   - id: The ID of the access group
+//   - environmentId: The ID of the environment to add to the access group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) AddEnvironmentToAccessGroup(id int, environmentId int) error <span class="cov8" title="1">{
+        return c.cli.AddEnvironmentToEndpointGroup(int64(id), int64(environmentId))
+}</span>
+
+// RemoveEnvironmentFromAccessGroup removes an environment from an access group
+//
+// Parameters:
+//   - id: The ID of the access group
+//   - environmentId: The ID of the environment to remove from the access group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) RemoveEnvironmentFromAccessGroup(id int, environmentId int) error <span class="cov8" title="1">{
+        return c.cli.RemoveEnvironmentFromEndpointGroup(int64(id), int64(environmentId))
+}</span>
+</pre>
+		
+		<pre class="file" id="file15" style="display: none">package client
+
+import (
+        "net/http"
+
+        "github.com/portainer/client-api-go/v2/client"
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+// PortainerAPIClient defines the interface for the underlying Portainer API client
+type PortainerAPIClient interface {
+        ListEdgeGroups() ([]*apimodels.EdgegroupsDecoratedEdgeGroup, error)
+        CreateEdgeGroup(name string, environmentIds []int64) (int64, error)
+        UpdateEdgeGroup(id int64, name string, environmentIds *[]int64, tagIds *[]int64) error
+        ListEdgeStacks() ([]*apimodels.PortainereeEdgeStack, error)
+        CreateEdgeStack(name string, file string, environmentGroupIds []int64) (int64, error)
+        UpdateEdgeStack(id int64, file string, environmentGroupIds []int64) error
+        GetEdgeStackFile(id int64) (string, error)
+        ListEndpointGroups() ([]*apimodels.PortainerEndpointGroup, error)
+        CreateEndpointGroup(name string, associatedEndpoints []int64) (int64, error)
+        UpdateEndpointGroup(id int64, name *string, userAccesses *map[int64]string, teamAccesses *map[int64]string) error
+        AddEnvironmentToEndpointGroup(groupId int64, environmentId int64) error
+        RemoveEnvironmentFromEndpointGroup(groupId int64, environmentId int64) error
+        ListEndpoints() ([]*apimodels.PortainereeEndpoint, error)
+        GetEndpoint(id int64) (*apimodels.PortainereeEndpoint, error)
+        UpdateEndpoint(id int64, tagIds *[]int64, userAccesses *map[int64]string, teamAccesses *map[int64]string) error
+        GetSettings() (*apimodels.PortainereeSettings, error)
+        ListTags() ([]*apimodels.PortainerTag, error)
+        CreateTag(name string) (int64, error)
+        ListTeams() ([]*apimodels.PortainerTeam, error)
+        ListTeamMemberships() ([]*apimodels.PortainerTeamMembership, error)
+        CreateTeam(name string) (int64, error)
+        UpdateTeamName(id int, name string) error
+        DeleteTeamMembership(id int) error
+        CreateTeamMembership(teamId int, userId int) error
+        ListUsers() ([]*apimodels.PortainereeUser, error)
+        UpdateUserRole(id int, role int64) error
+        GetVersion() (string, error)
+        ProxyDockerRequest(environmentId int, opts client.ProxyRequestOptions) (*http.Response, error)
+}
+
+// PortainerClient is a wrapper around the Portainer SDK client
+// that provides simplified access to Portainer API functionality.
+type PortainerClient struct {
+        cli PortainerAPIClient
+}
+
+// ClientOption defines a function that configures a PortainerClient.
+type ClientOption func(*clientOptions)
+
+// clientOptions holds configuration options for the PortainerClient.
+type clientOptions struct {
+        skipTLSVerify bool
+}
+
+// WithSkipTLSVerify configures whether to skip TLS certificate verification.
+// Setting this to true is not recommended for production environments.
+func WithSkipTLSVerify(skip bool) ClientOption <span class="cov8" title="1">{
+        return func(o *clientOptions) </span><span class="cov8" title="1">{
+                o.skipTLSVerify = skip
+        }</span>
+}
+
+// NewPortainerClient creates a new PortainerClient instance with the provided
+// server URL and authentication token.
+//
+// Parameters:
+//   - serverURL: The base URL of the Portainer server
+//   - token: The authentication token for API access
+//   - opts: Optional configuration options for the client
+//
+// Returns:
+//   - A configured PortainerClient ready for API operations
+func NewPortainerClient(serverURL string, token string, opts ...ClientOption) *PortainerClient <span class="cov8" title="1">{
+        options := clientOptions{
+                skipTLSVerify: false, // Default to secure TLS verification
+        }
+
+        for _, opt := range opts </span><span class="cov8" title="1">{
+                opt(&amp;options)
+        }</span>
+
+        <span class="cov8" title="1">return &amp;PortainerClient{
+                cli: client.NewPortainerClient(serverURL, token, client.WithSkipTLSVerify(options.skipTLSVerify)),
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file16" style="display: none">package client
+
+import (
+        "net/http"
+
+        "github.com/portainer/client-api-go/v2/client"
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+)
+
+// ProxyDockerRequest proxies a Docker API request to a specific Portainer environment.
+//
+// Parameters:
+//   - opts: Options defining the proxied request (environmentID, method, path, query params, headers, body)
+//
+// Returns:
+//   - *http.Response: The response from the Docker API
+//   - error: Any error that occurred during the request
+func (c *PortainerClient) ProxyDockerRequest(opts models.DockerProxyRequestOptions) (*http.Response, error) <span class="cov8" title="1">{
+        proxyOpts := client.ProxyRequestOptions{
+                Method:        opts.Method,
+                DockerAPIPath: opts.Path,
+                Body:          opts.Body,
+        }
+
+        if len(opts.QueryParams) &gt; 0 </span><span class="cov8" title="1">{
+                proxyOpts.QueryParams = opts.QueryParams
+        }</span>
+
+        <span class="cov8" title="1">if len(opts.Headers) &gt; 0 </span><span class="cov8" title="1">{
+                proxyOpts.Headers = opts.Headers
+        }</span>
+
+        <span class="cov8" title="1">return c.cli.ProxyDockerRequest(opts.EnvironmentID, proxyOpts)</span>
+}
+</pre>
+		
+		<pre class="file" id="file17" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+// GetEnvironments retrieves all environments from the Portainer server.
+//
+// Returns:
+//   - A slice of Environment objects
+//   - An error if the operation fails
+func (c *PortainerClient) GetEnvironments() ([]models.Environment, error) <span class="cov8" title="1">{
+        endpoints, err := c.cli.ListEndpoints()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list endpoints: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">environments := make([]models.Environment, len(endpoints))
+        for i, endpoint := range endpoints </span><span class="cov8" title="1">{
+                environments[i] = models.ConvertEndpointToEnvironment(endpoint)
+        }</span>
+
+        <span class="cov8" title="1">return environments, nil</span>
+}
+
+// UpdateEnvironmentTags updates the tags associated with an environment.
+//
+// Parameters:
+//   - id: The ID of the environment to update
+//   - tagIds: A slice of tag IDs to associate with the environment
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateEnvironmentTags(id int, tagIds []int) error <span class="cov8" title="1">{
+        tags := utils.IntToInt64Slice(tagIds)
+        err := c.cli.UpdateEndpoint(int64(id),
+                &amp;tags,
+                nil,
+                nil,
+        )
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update environment tags: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// UpdateEnvironmentUserAccesses updates the user access policies of an environment.
+//
+// Parameters:
+//   - id: The ID of the environment to update
+//   - userAccesses: Map of user IDs to their access level
+//
+// Valid access levels are:
+//   - environment_administrator
+//   - helpdesk_user
+//   - standard_user
+//   - readonly_user
+//   - operator_user
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateEnvironmentUserAccesses(id int, userAccesses map[int]string) error <span class="cov8" title="1">{
+        uac := utils.IntToInt64Map(userAccesses)
+        err := c.cli.UpdateEndpoint(int64(id),
+                nil,
+                &amp;uac,
+                nil,
+        )
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update environment user accesses: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// UpdateEnvironmentTeamAccesses updates the team access policies of an environment.
+//
+// Parameters:
+//   - id: The ID of the environment to update
+//   - teamAccesses: Map of team IDs to their access level
+//
+// Valid access levels are:
+//   - environment_administrator
+//   - helpdesk_user
+//   - standard_user
+//   - readonly_user
+//   - operator_user
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateEnvironmentTeamAccesses(id int, teamAccesses map[int]string) error <span class="cov8" title="1">{
+        tac := utils.IntToInt64Map(teamAccesses)
+        err := c.cli.UpdateEndpoint(int64(id),
+                nil,
+                nil,
+                &amp;tac,
+        )
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update environment team accesses: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file18" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+// GetEnvironmentGroups retrieves all environment groups from the Portainer server.
+// Environment groups are the equivalent of Edge Groups in Portainer.
+//
+// Returns:
+//   - A slice of Group objects
+//   - An error if the operation fails
+func (c *PortainerClient) GetEnvironmentGroups() ([]models.Group, error) <span class="cov8" title="1">{
+        edgeGroups, err := c.cli.ListEdgeGroups()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list edge groups: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">groups := make([]models.Group, len(edgeGroups))
+        for i, eg := range edgeGroups </span><span class="cov8" title="1">{
+                groups[i] = models.ConvertEdgeGroupToGroup(eg)
+        }</span>
+
+        <span class="cov8" title="1">return groups, nil</span>
+}
+
+// CreateEnvironmentGroup creates a new environment group on the Portainer server.
+// Environment groups are the equivalent of Edge Groups in Portainer.
+// Parameters:
+//   - name: The name of the environment group
+//   - environmentIds: A slice of environment IDs to include in the group
+//
+// Returns:
+//   - The ID of the created environment group
+//   - An error if the operation fails
+func (c *PortainerClient) CreateEnvironmentGroup(name string, environmentIds []int) (int, error) <span class="cov8" title="1">{
+        id, err := c.cli.CreateEdgeGroup(name, utils.IntToInt64Slice(environmentIds))
+        if err != nil </span><span class="cov8" title="1">{
+                return 0, fmt.Errorf("failed to create environment group: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return int(id), nil</span>
+}
+
+// UpdateEnvironmentGroupName updates the name of an existing environment group.
+// Environment groups are the equivalent of Edge Groups in Portainer.
+//
+// Parameters:
+//   - id: The ID of the environment group to update
+//   - name: The new name for the environment group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateEnvironmentGroupName(id int, name string) error <span class="cov8" title="1">{
+        err := c.cli.UpdateEdgeGroup(int64(id), name, nil, nil)
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update environment group name: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// UpdateEnvironmentGroupEnvironments updates the environments associated with an environment group.
+// Environment groups are the equivalent of Edge Groups in Portainer.
+//
+// Parameters:
+//   - id: The ID of the environment group to update
+//   - name: The name of the environment group, required.
+//   - environmentIds: A slice of environment IDs to include in the group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateEnvironmentGroupEnvironments(id int, name string, environmentIds []int) error <span class="cov8" title="1">{
+        envs := utils.IntToInt64Slice(environmentIds)
+        err := c.cli.UpdateEdgeGroup(int64(id), name, &amp;envs, nil)
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update environment group environments: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+
+// UpdateEnvironmentGroupTags updates the tags associated with an environment group.
+// Environment groups are the equivalent of Edge Groups in Portainer.
+//
+// Parameters:
+//   - id: The ID of the environment group to update
+//   - name: The name of the environment group, required.
+//   - tagIds: A slice of tag IDs to include in the group
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateEnvironmentGroupTags(id int, name string, tagIds []int) error <span class="cov8" title="1">{
+        tags := utils.IntToInt64Slice(tagIds)
+        err := c.cli.UpdateEdgeGroup(int64(id), name, nil, &amp;tags)
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update environment group tags: %w", err)
+        }</span>
+        <span class="cov8" title="1">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file19" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+)
+
+func (c *PortainerClient) GetSettings() (models.PortainerSettings, error) <span class="cov8" title="1">{
+        settings, err := c.cli.GetSettings()
+        if err != nil </span><span class="cov8" title="1">{
+                return models.PortainerSettings{}, fmt.Errorf("failed to get settings: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return models.ConvertSettingsToPortainerSettings(settings), nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file20" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+// GetStacks retrieves all stacks from the Portainer server.
+// Stacks are the equivalent of Edge Stacks in Portainer.
+//
+// Returns:
+//   - A slice of Stack objects
+//   - An error if the operation fails
+func (c *PortainerClient) GetStacks() ([]models.Stack, error) <span class="cov8" title="1">{
+        edgeStacks, err := c.cli.ListEdgeStacks()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list edge stacks: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">stacks := make([]models.Stack, len(edgeStacks))
+        for i, es := range edgeStacks </span><span class="cov8" title="1">{
+                stacks[i] = models.ConvertEdgeStackToStack(es)
+        }</span>
+
+        <span class="cov8" title="1">return stacks, nil</span>
+}
+
+// GetStackFile retrieves the file content of a stack from the Portainer server.
+// Stacks are the equivalent of Edge Stacks in Portainer.
+//
+// Parameters:
+//   - id: The ID of the stack to retrieve
+//
+// Returns:
+//   - The file content of the stack (Compose file)
+//   - An error if the operation fails
+func (c *PortainerClient) GetStackFile(id int) (string, error) <span class="cov8" title="1">{
+        file, err := c.cli.GetEdgeStackFile(int64(id))
+        if err != nil </span><span class="cov8" title="1">{
+                return "", fmt.Errorf("failed to get edge stack file: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return file, nil</span>
+}
+
+// CreateStack creates a new stack on the Portainer server.
+// This function specifically creates a Docker Compose stack.
+// Stacks are the equivalent of Edge Stacks in Portainer.
+//
+// Parameters:
+//   - name: The name of the stack
+//   - file: The file content of the stack (Compose file)
+//   - environmentGroupIds: A slice of environment group IDs to include in the stack
+//
+// Returns:
+//   - The ID of the created stack
+//   - An error if the operation fails
+func (c *PortainerClient) CreateStack(name, file string, environmentGroupIds []int) (int, error) <span class="cov8" title="1">{
+        id, err := c.cli.CreateEdgeStack(name, file, utils.IntToInt64Slice(environmentGroupIds))
+        if err != nil </span><span class="cov8" title="1">{
+                return 0, fmt.Errorf("failed to create edge stack: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return int(id), nil</span>
+}
+
+// UpdateStack updates an existing stack on the Portainer server.
+// This function specifically updates a Docker Compose stack.
+// Stacks are the equivalent of Edge Stacks in Portainer.
+//
+// Parameters:
+//   - id: The ID of the stack to update
+//   - file: The file content of the stack (Compose file)
+//   - environmentGroupIds: A slice of environment group IDs to include in the stack
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateStack(id int, file string, environmentGroupIds []int) error <span class="cov8" title="1">{
+        err := c.cli.UpdateEdgeStack(int64(id), file, utils.IntToInt64Slice(environmentGroupIds))
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to update edge stack: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file21" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+)
+
+// GetEnvironmentTags retrieves all environment tags from the Portainer server.
+// Environment tags are the equivalent of Tags in Portainer.
+//
+// Returns:
+//   - A slice of EnvironmentTag objects
+//   - An error if the operation fails
+func (c *PortainerClient) GetEnvironmentTags() ([]models.EnvironmentTag, error) <span class="cov8" title="1">{
+        tags, err := c.cli.ListTags()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list environment tags: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">environmentTags := make([]models.EnvironmentTag, len(tags))
+        for i, tag := range tags </span><span class="cov8" title="1">{
+                environmentTags[i] = models.ConvertTagToEnvironmentTag(tag)
+        }</span>
+
+        <span class="cov8" title="1">return environmentTags, nil</span>
+}
+
+// CreateEnvironmentTag creates a new environment tag on the Portainer server.
+// Environment tags are the equivalent of Tags in Portainer.
+//
+// Parameters:
+//   - name: The name of the environment tag
+//
+// Returns:
+//   - The ID of the created environment tag
+//   - An error if the operation fails
+func (c *PortainerClient) CreateEnvironmentTag(name string) (int, error) <span class="cov8" title="1">{
+        id, err := c.cli.CreateTag(name)
+        if err != nil </span><span class="cov8" title="1">{
+                return 0, fmt.Errorf("failed to create environment tag: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return int(id), nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file22" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+)
+
+// GetTeams retrieves all teams from the Portainer server.
+//
+// Returns:
+//   - A slice of Team objects containing team information
+//   - An error if the operation fails
+func (c *PortainerClient) GetTeams() ([]models.Team, error) <span class="cov8" title="1">{
+        portainerTeams, err := c.cli.ListTeams()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list teams: %w", err)
+        }</span>
+
+        // Get team memberships to populate team members
+        <span class="cov8" title="1">memberships, err := c.cli.ListTeamMemberships()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list team memberships: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">teams := make([]models.Team, len(portainerTeams))
+        for i, team := range portainerTeams </span><span class="cov8" title="1">{
+                teams[i] = models.ConvertToTeam(team, memberships)
+        }</span>
+
+        <span class="cov8" title="1">return teams, nil</span>
+}
+
+// UpdateTeamName updates the name of a team.
+//
+// Parameters:
+//   - id: The ID of the team to update
+//   - name: The new name for the team
+func (c *PortainerClient) UpdateTeamName(id int, name string) error <span class="cov8" title="1">{
+        return c.cli.UpdateTeamName(id, name)
+}</span>
+
+// CreateTeam creates a new team.
+//
+// Parameters:
+//   - name: The name of the team
+//
+// Returns:
+//   - The ID of the created team
+//   - An error if the operation fails
+func (c *PortainerClient) CreateTeam(name string) (int, error) <span class="cov8" title="1">{
+        id, err := c.cli.CreateTeam(name)
+        if err != nil </span><span class="cov8" title="1">{
+                return 0, fmt.Errorf("failed to create team: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return int(id), nil</span>
+}
+
+// UpdateTeamMembers updates the members of a team.
+//
+// Parameters:
+//   - teamId: The ID of the team to update
+//   - userIds: The IDs of the users associated with the team
+func (c *PortainerClient) UpdateTeamMembers(teamId int, userIds []int) error <span class="cov8" title="1">{
+        memberships, err := c.cli.ListTeamMemberships()
+        if err != nil </span><span class="cov8" title="1">{
+                return fmt.Errorf("failed to list team memberships: %w", err)
+        }</span>
+
+        // Track which users are already members of the team
+        <span class="cov8" title="1">existingMembers := make(map[int]bool)
+
+        // First, handle existing memberships
+        for _, membership := range memberships </span><span class="cov8" title="1">{
+                if membership.TeamID == int64(teamId) </span><span class="cov8" title="1">{
+                        userID := membership.UserID
+                        existingMembers[int(userID)] = true
+
+                        // Check if this user should remain in the team
+                        shouldKeep := false
+                        for _, id := range userIds </span><span class="cov8" title="1">{
+                                if id == int(userID) </span><span class="cov8" title="1">{
+                                        shouldKeep = true
+                                        break</span>
+                                }
+                        }
+
+                        // If user should not remain in the team, delete the membership
+                        <span class="cov8" title="1">if !shouldKeep </span><span class="cov8" title="1">{
+                                if err := c.cli.DeleteTeamMembership(int(membership.ID)); err != nil </span><span class="cov8" title="1">{
+                                        return fmt.Errorf("failed to delete team membership for user %d: %w", userID, err)
+                                }</span>
+                        }
+                }
+        }
+
+        // Then, create memberships for new users
+        <span class="cov8" title="1">for _, userID := range userIds </span><span class="cov8" title="1">{
+                // Skip if user is already a member
+                if existingMembers[userID] </span><span class="cov8" title="1">{
+                        continue</span>
+                }
+
+                // Create new membership for this user
+                <span class="cov8" title="1">if err := c.cli.CreateTeamMembership(teamId, userID); err != nil </span><span class="cov8" title="1">{
+                        return fmt.Errorf("failed to create team membership for user %d: %w", userID, err)
+                }</span>
+        }
+
+        <span class="cov8" title="1">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file23" style="display: none">package client
+
+import (
+        "fmt"
+
+        "github.com/portainer/portainer-mcp/pkg/portainer/models"
+)
+
+// GetUsers retrieves all users from the Portainer server.
+//
+// Returns:
+//   - A slice of User objects containing user information
+//   - An error if the operation fails
+func (c *PortainerClient) GetUsers() ([]models.User, error) <span class="cov8" title="1">{
+        portainerUsers, err := c.cli.ListUsers()
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("failed to list users: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">users := make([]models.User, len(portainerUsers))
+        for i, user := range portainerUsers </span><span class="cov8" title="1">{
+                users[i] = models.ConvertToUser(user)
+        }</span>
+
+        <span class="cov8" title="1">return users, nil</span>
+}
+
+// UpdateUserRole updates the role of a user.
+//
+// Parameters:
+//   - id: The ID of the user to update
+//   - role: The new role for the user. Must be one of: admin, user, edge_admin
+//
+// Returns:
+//   - An error if the operation fails
+func (c *PortainerClient) UpdateUserRole(id int, role string) error <span class="cov8" title="1">{
+        roleInt := convertRole(role)
+        if roleInt == 0 </span><span class="cov8" title="1">{
+                return fmt.Errorf("invalid role: must be admin, user or edge_admin")
+        }</span>
+
+        <span class="cov8" title="1">return c.cli.UpdateUserRole(id, roleInt)</span>
+}
+
+func convertRole(role string) int64 <span class="cov8" title="1">{
+        switch role </span>{
+        case models.UserRoleAdmin:<span class="cov8" title="1">
+                return 1</span>
+        case models.UserRoleUser:<span class="cov8" title="1">
+                return 2</span>
+        case models.UserRoleEdgeAdmin:<span class="cov8" title="1">
+                return 3</span>
+        default:<span class="cov8" title="1">
+                return 0</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file24" style="display: none">package client
+
+import "fmt"
+
+func (c *PortainerClient) GetVersion() (string, error) <span class="cov8" title="1">{
+        version, err := c.cli.GetVersion()
+        if err != nil </span><span class="cov8" title="1">{
+                return "", fmt.Errorf("failed to get version: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return version, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file25" style="display: none">package models
+
+import (
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+type AccessGroup struct {
+        ID             int            `json:"id"`
+        Name           string         `json:"name"`
+        EnvironmentIds []int          `json:"environment_ids"`
+        UserAccesses   map[int]string `json:"user_accesses"`
+        TeamAccesses   map[int]string `json:"team_accesses"`
+}
+
+func ConvertEndpointGroupToAccessGroup(rawGroup *apimodels.PortainerEndpointGroup, rawEndpoints []*apimodels.PortainereeEndpoint) AccessGroup <span class="cov8" title="1">{
+        environmentIds := make([]int, 0)
+        for _, env := range rawEndpoints </span><span class="cov8" title="1">{
+                if env.GroupID == rawGroup.ID </span><span class="cov8" title="1">{
+                        environmentIds = append(environmentIds, int(env.ID))
+                }</span>
+        }
+
+        <span class="cov8" title="1">return AccessGroup{
+                ID:             int(rawGroup.ID),
+                Name:           rawGroup.Name,
+                EnvironmentIds: environmentIds,
+                UserAccesses:   convertAccesses(rawGroup.UserAccessPolicies),
+                TeamAccesses:   convertAccesses(rawGroup.TeamAccessPolicies),
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file26" style="display: none">package models
+
+import (
+        "strconv"
+
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+func convertAccesses[T apimodels.PortainerUserAccessPolicies | apimodels.PortainerTeamAccessPolicies](rawPolicies T) map[int]string <span class="cov8" title="1">{
+        accesses := make(map[int]string)
+        for idStr, role := range rawPolicies </span><span class="cov8" title="1">{
+                id, err := strconv.Atoi(idStr)
+                if err == nil </span><span class="cov8" title="1">{
+                        accesses[id] = convertAccessPolicyRole(&amp;role)
+                }</span>
+        }
+        <span class="cov8" title="1">return accesses</span>
+}
+
+func convertAccessPolicyRole(rawPolicy *apimodels.PortainerAccessPolicy) string <span class="cov8" title="1">{
+        switch rawPolicy.RoleID </span>{
+        case 1:<span class="cov8" title="1">
+                return "environment_administrator"</span>
+        case 2:<span class="cov8" title="1">
+                return "helpdesk_user"</span>
+        case 3:<span class="cov8" title="1">
+                return "standard_user"</span>
+        case 4:<span class="cov8" title="1">
+                return "readonly_user"</span>
+        case 5:<span class="cov8" title="1">
+                return "operator_user"</span>
+        default:<span class="cov8" title="1">
+                return "unknown"</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file27" style="display: none">package models
+
+import (
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+type Environment struct {
+        ID           int            `json:"id"`
+        Name         string         `json:"name"`
+        Status       string         `json:"status"`
+        Type         string         `json:"type"`
+        TagIds       []int          `json:"tag_ids"`
+        UserAccesses map[int]string `json:"user_accesses"`
+        TeamAccesses map[int]string `json:"team_accesses"`
+}
+
+// Environment status constants
+const (
+        EnvironmentStatusActive   = "active"
+        EnvironmentStatusInactive = "inactive"
+        EnvironmentStatusUnknown  = "unknown"
+)
+
+// Environment type constants
+const (
+        EnvironmentTypeDockerLocal         = "docker-local"
+        EnvironmentTypeDockerAgent         = "docker-agent"
+        EnvironmentTypeAzureACI            = "azure-aci"
+        EnvironmentTypeDockerEdgeAgent     = "docker-edge-agent"
+        EnvironmentTypeKubernetesLocal     = "kubernetes-local"
+        EnvironmentTypeKubernetesAgent     = "kubernetes-agent"
+        EnvironmentTypeKubernetesEdgeAgent = "kubernetes-edge-agent"
+        EnvironmentTypeUnknown             = "unknown"
+)
+
+func ConvertEndpointToEnvironment(rawEndpoint *apimodels.PortainereeEndpoint) Environment <span class="cov8" title="1">{
+        return Environment{
+                ID:           int(rawEndpoint.ID),
+                Name:         rawEndpoint.Name,
+                Status:       convertEnvironmentStatus(rawEndpoint),
+                Type:         convertEnvironmentType(rawEndpoint),
+                TagIds:       utils.Int64ToIntSlice(rawEndpoint.TagIds),
+                UserAccesses: convertAccesses(rawEndpoint.UserAccessPolicies),
+                TeamAccesses: convertAccesses(rawEndpoint.TeamAccessPolicies),
+        }
+}</span>
+
+func convertEnvironmentStatus(rawEndpoint *apimodels.PortainereeEndpoint) string <span class="cov8" title="1">{
+        if rawEndpoint.Type == 4 || rawEndpoint.Type == 7 </span><span class="cov8" title="1">{
+                return convertEdgeEnvironmentStatus(rawEndpoint)
+        }</span>
+        <span class="cov8" title="1">return convertStandardEnvironmentStatus(rawEndpoint)</span>
+}
+
+func convertStandardEnvironmentStatus(rawEndpoint *apimodels.PortainereeEndpoint) string <span class="cov8" title="1">{
+        switch rawEndpoint.Status </span>{
+        case 1:<span class="cov8" title="1">
+                return EnvironmentStatusActive</span>
+        case 2:<span class="cov8" title="1">
+                return EnvironmentStatusInactive</span>
+        default:<span class="cov8" title="1">
+                return EnvironmentStatusUnknown</span>
+        }
+}
+
+func convertEdgeEnvironmentStatus(rawEndpoint *apimodels.PortainereeEndpoint) string <span class="cov8" title="1">{
+        if rawEndpoint.Heartbeat </span><span class="cov8" title="1">{
+                return EnvironmentStatusActive
+        }</span>
+        <span class="cov8" title="1">return EnvironmentStatusInactive</span>
+}
+
+func convertEnvironmentType(rawEndpoint *apimodels.PortainereeEndpoint) string <span class="cov8" title="1">{
+        switch rawEndpoint.Type </span>{
+        case 1:<span class="cov8" title="1">
+                return EnvironmentTypeDockerLocal</span>
+        case 2:<span class="cov8" title="1">
+                return EnvironmentTypeDockerAgent</span>
+        case 3:<span class="cov8" title="1">
+                return EnvironmentTypeAzureACI</span>
+        case 4:<span class="cov8" title="1">
+                return EnvironmentTypeDockerEdgeAgent</span>
+        case 5:<span class="cov8" title="1">
+                return EnvironmentTypeKubernetesLocal</span>
+        case 6:<span class="cov8" title="1">
+                return EnvironmentTypeKubernetesAgent</span>
+        case 7:<span class="cov8" title="1">
+                return EnvironmentTypeKubernetesEdgeAgent</span>
+        default:<span class="cov8" title="1">
+                return EnvironmentTypeUnknown</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file28" style="display: none">package models
+
+import (
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+type Group struct {
+        ID             int    `json:"id"`
+        Name           string `json:"name"`
+        EnvironmentIds []int  `json:"environment_ids"`
+        TagIds         []int  `json:"tag_ids"`
+}
+
+func ConvertEdgeGroupToGroup(rawEdgeGroup *apimodels.EdgegroupsDecoratedEdgeGroup) Group <span class="cov8" title="1">{
+        return Group{
+                ID:             int(rawEdgeGroup.ID),
+                Name:           rawEdgeGroup.Name,
+                EnvironmentIds: utils.Int64ToIntSlice(rawEdgeGroup.Endpoints),
+                TagIds:         utils.Int64ToIntSlice(rawEdgeGroup.TagIds),
+        }
+}</span>
+</pre>
+		
+		<pre class="file" id="file29" style="display: none">package models
+
+import apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+
+type PortainerSettings struct {
+        Authentication struct {
+                Method string `json:"method"`
+        } `json:"authentication"`
+        Edge struct {
+                Enabled   bool   `json:"enabled"`
+                ServerURL string `json:"server_url"`
+        } `json:"edge"`
+}
+
+const (
+        AuthenticationMethodInternal = "internal"
+        AuthenticationMethodLDAP     = "ldap"
+        AuthenticationMethodOAuth    = "oauth"
+        AuthenticationMethodUnknown  = "unknown"
+)
+
+func ConvertSettingsToPortainerSettings(rawSettings *apimodels.PortainereeSettings) PortainerSettings <span class="cov8" title="1">{
+        s := PortainerSettings{}
+
+        s.Authentication.Method = convertAuthenticationMethod(rawSettings.AuthenticationMethod)
+        s.Edge.Enabled = rawSettings.EnableEdgeComputeFeatures
+        s.Edge.ServerURL = rawSettings.Edge.TunnelServerAddress
+
+        return s
+}</span>
+
+func convertAuthenticationMethod(method int64) string <span class="cov8" title="1">{
+        switch method </span>{
+        case 1:<span class="cov8" title="1">
+                return AuthenticationMethodInternal</span>
+        case 2:<span class="cov8" title="1">
+                return AuthenticationMethodLDAP</span>
+        case 3:<span class="cov8" title="1">
+                return AuthenticationMethodOAuth</span>
+        default:<span class="cov8" title="1">
+                return AuthenticationMethodUnknown</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file30" style="display: none">package models
+
+import (
+        "time"
+
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+        "github.com/portainer/portainer-mcp/pkg/portainer/utils"
+)
+
+type Stack struct {
+        ID                  int    `json:"id"`
+        Name                string `json:"name"`
+        CreatedAt           string `json:"created_at"`
+        EnvironmentGroupIds []int  `json:"group_ids"`
+}
+
+func ConvertEdgeStackToStack(rawEdgeStack *apimodels.PortainereeEdgeStack) Stack <span class="cov8" title="1">{
+        createdAt := time.Unix(rawEdgeStack.CreationDate, 0).Format(time.RFC3339)
+
+        return Stack{
+                ID:                  int(rawEdgeStack.ID),
+                Name:                rawEdgeStack.Name,
+                CreatedAt:           createdAt,
+                EnvironmentGroupIds: utils.Int64ToIntSlice(rawEdgeStack.EdgeGroups),
+        }
+}</span>
+</pre>
+		
+		<pre class="file" id="file31" style="display: none">package models
+
+import (
+        "strconv"
+
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+type EnvironmentTag struct {
+        ID             int    `json:"id"`
+        Name           string `json:"name"`
+        EnvironmentIds []int  `json:"environment_ids"`
+}
+
+func ConvertTagToEnvironmentTag(rawTag *apimodels.PortainerTag) EnvironmentTag <span class="cov8" title="1">{
+        environmentIDs := make([]int, 0, len(rawTag.Endpoints))
+
+        for endpointID := range rawTag.Endpoints </span><span class="cov8" title="1">{
+                id, err := strconv.Atoi(endpointID)
+                if err == nil </span><span class="cov8" title="1">{
+                        environmentIDs = append(environmentIDs, id)
+                }</span>
+        }
+
+        <span class="cov8" title="1">return EnvironmentTag{
+                ID:             int(rawTag.ID),
+                Name:           rawTag.Name,
+                EnvironmentIds: environmentIDs,
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file32" style="display: none">package models
+
+import (
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+type Team struct {
+        ID        int    `json:"id"`
+        Name      string `json:"name"`
+        MemberIDs []int  `json:"members"`
+}
+
+func ConvertToTeam(rawTeam *apimodels.PortainerTeam, rawMemberships []*apimodels.PortainerTeamMembership) Team <span class="cov8" title="1">{
+        memberIDs := make([]int, 0)
+        for _, member := range rawMemberships </span><span class="cov8" title="1">{
+                if member.TeamID == rawTeam.ID </span><span class="cov8" title="1">{
+                        memberIDs = append(memberIDs, int(member.UserID))
+                }</span>
+        }
+
+        <span class="cov8" title="1">return Team{
+                ID:        int(rawTeam.ID),
+                Name:      rawTeam.Name,
+                MemberIDs: memberIDs,
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file33" style="display: none">package models
+
+import (
+        apimodels "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+type User struct {
+        ID       int    `json:"id"`
+        Username string `json:"username"`
+        Role     string `json:"role"`
+}
+
+// User role constants
+const (
+        UserRoleAdmin     = "admin"
+        UserRoleUser      = "user"
+        UserRoleEdgeAdmin = "edge_admin"
+        UserRoleUnknown   = "unknown"
+)
+
+func ConvertToUser(rawUser *apimodels.PortainereeUser) User <span class="cov8" title="1">{
+        return User{
+                ID:       int(rawUser.ID),
+                Username: rawUser.Username,
+                Role:     convertUserRole(rawUser),
+        }
+}</span>
+
+func convertUserRole(rawUser *apimodels.PortainereeUser) string <span class="cov8" title="1">{
+        switch rawUser.Role </span>{
+        case 1:<span class="cov8" title="1">
+                return UserRoleAdmin</span>
+        case 2:<span class="cov8" title="1">
+                return UserRoleUser</span>
+        case 3:<span class="cov8" title="1">
+                return UserRoleEdgeAdmin</span>
+        default:<span class="cov8" title="1">
+                return UserRoleUnknown</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file34" style="display: none">package utils
+
+// Int64ToIntSlice converts a slice of int64 values to a slice of int values.
+// This may result in data loss if the int64 values exceed the range of int.
+func Int64ToIntSlice(int64s []int64) []int <span class="cov8" title="1">{
+        ints := make([]int, len(int64s))
+        for i, int64 := range int64s </span><span class="cov8" title="1">{
+                ints[i] = int(int64)
+        }</span>
+        <span class="cov8" title="1">return ints</span>
+}
+
+// IntToInt64Slice converts a slice of int values to a slice of int64 values.
+func IntToInt64Slice(ints []int) []int64 <span class="cov8" title="1">{
+        int64s := make([]int64, len(ints))
+        for i, int := range ints </span><span class="cov8" title="1">{
+                int64s[i] = int64(int)
+        }</span>
+        <span class="cov8" title="1">return int64s</span>
+}
+
+// IntToInt64Map converts a map with int keys to a map with int64 keys.
+// The string values remain unchanged.
+func IntToInt64Map(intMap map[int]string) map[int64]string <span class="cov8" title="1">{
+        int64Map := make(map[int64]string, len(intMap))
+        for key, value := range intMap </span><span class="cov8" title="1">{
+                int64Map[int64(key)] = value
+        }</span>
+        <span class="cov8" title="1">return int64Map</span>
+}
+</pre>
+		
+		<pre class="file" id="file35" style="display: none">package toolgen
+
+import (
+        "fmt"
+
+        "github.com/mark3labs/mcp-go/mcp"
+)
+
+// ParameterParser provides methods to safely extract parameters from request arguments
+type ParameterParser struct {
+        args map[string]any
+}
+
+// NewParameterParser creates a new parameter parser for the given request
+func NewParameterParser(request mcp.CallToolRequest) *ParameterParser <span class="cov8" title="1">{
+        return &amp;ParameterParser{
+                args: request.Params.Arguments,
+        }
+}</span>
+
+// GetString extracts a string parameter from the request
+func (p *ParameterParser) GetString(name string, required bool) (string, error) <span class="cov8" title="1">{
+        value, ok := p.args[name]
+        if !ok || value == nil </span><span class="cov8" title="1">{
+                if required </span><span class="cov8" title="1">{
+                        return "", fmt.Errorf("%s is required", name)
+                }</span>
+                <span class="cov8" title="1">return "", nil</span>
+        }
+
+        <span class="cov8" title="1">strValue, ok := value.(string)
+        if !ok </span><span class="cov8" title="1">{
+                return "", fmt.Errorf("%s must be a string", name)
+        }</span>
+
+        <span class="cov8" title="1">return strValue, nil</span>
+}
+
+// GetNumber extracts a number parameter from the request
+func (p *ParameterParser) GetNumber(name string, required bool) (float64, error) <span class="cov8" title="1">{
+        value, ok := p.args[name]
+        if !ok || value == nil </span><span class="cov8" title="1">{
+                if required </span><span class="cov8" title="1">{
+                        return 0, fmt.Errorf("%s is required", name)
+                }</span>
+                <span class="cov8" title="1">return 0, nil</span>
+        }
+
+        <span class="cov8" title="1">numValue, ok := value.(float64)
+        if !ok </span><span class="cov8" title="1">{
+                return 0, fmt.Errorf("%s must be a number", name)
+        }</span>
+
+        <span class="cov8" title="1">return numValue, nil</span>
+}
+
+// GetInt extracts an integer parameter from the request
+func (p *ParameterParser) GetInt(name string, required bool) (int, error) <span class="cov8" title="1">{
+        num, err := p.GetNumber(name, required)
+        if err != nil </span><span class="cov8" title="1">{
+                return 0, err
+        }</span>
+        <span class="cov8" title="1">return int(num), nil</span>
+}
+
+// GetBoolean extracts a boolean parameter from the request
+func (p *ParameterParser) GetBoolean(name string, required bool) (bool, error) <span class="cov8" title="1">{
+        value, ok := p.args[name]
+        if !ok || value == nil </span><span class="cov8" title="1">{
+                if required </span><span class="cov8" title="1">{
+                        return false, fmt.Errorf("%s is required", name)
+                }</span>
+                <span class="cov8" title="1">return false, nil</span>
+        }
+
+        <span class="cov8" title="1">boolValue, ok := value.(bool)
+        if !ok </span><span class="cov8" title="1">{
+                return false, fmt.Errorf("%s must be a boolean", name)
+        }</span>
+
+        <span class="cov8" title="1">return boolValue, nil</span>
+}
+
+// GetArrayOfIntegers extracts an array of numbers parameter from the request
+func (p *ParameterParser) GetArrayOfIntegers(name string, required bool) ([]int, error) <span class="cov8" title="1">{
+        value, ok := p.args[name]
+        if !ok || value == nil </span><span class="cov8" title="1">{
+                if required </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("%s is required", name)
+                }</span>
+                <span class="cov8" title="1">return []int{}, nil</span>
+        }
+
+        <span class="cov8" title="1">arrayValue, ok := value.([]any)
+        if !ok </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("%s must be an array", name)
+        }</span>
+
+        <span class="cov8" title="1">return parseArrayOfIntegers(arrayValue)</span>
+}
+
+// GetArrayOfObjects extracts an array of objects parameter from the request
+func (p *ParameterParser) GetArrayOfObjects(name string, required bool) ([]any, error) <span class="cov8" title="1">{
+        value, ok := p.args[name]
+        if !ok || value == nil </span><span class="cov8" title="1">{
+                if required </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("%s is required", name)
+                }</span>
+                <span class="cov8" title="1">return []any{}, nil</span>
+        }
+
+        <span class="cov8" title="1">arrayValue, ok := value.([]any)
+        if !ok </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("%s must be an array", name)
+        }</span>
+
+        <span class="cov8" title="1">return arrayValue, nil</span>
+}
+
+// parseArrayOfIntegers converts a slice of any type to a slice of integers.
+// Returns an error if any value cannot be parsed as an integer.
+//
+// Example:
+//
+//        ids, err := parseArrayOfIntegers([]any{1, 2, 3})
+//        // ids = []int{1, 2, 3}
+func parseArrayOfIntegers(array []any) ([]int, error) <span class="cov8" title="1">{
+        result := make([]int, 0, len(array))
+
+        for _, item := range array </span><span class="cov8" title="1">{
+                idFloat, ok := item.(float64)
+                if !ok </span><span class="cov8" title="1">{
+                        return nil, fmt.Errorf("failed to parse '%v' as integer", item)
+                }</span>
+                <span class="cov8" title="1">result = append(result, int(idFloat))</span>
+        }
+
+        <span class="cov8" title="1">return result, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file36" style="display: none">package toolgen
+
+import (
+        "fmt"
+        "log"
+        "os"
+
+        "github.com/mark3labs/mcp-go/mcp"
+        "golang.org/x/mod/semver"
+        "gopkg.in/yaml.v3"
+)
+
+// ToolsConfig represents the entire YAML configuration
+type ToolsConfig struct {
+        Version string           `yaml:"version"`
+        Tools   []ToolDefinition `yaml:"tools"`
+}
+
+// ToolDefinition represents a single tool in the YAML config
+type ToolDefinition struct {
+        Name        string                `yaml:"name"`
+        Description string                `yaml:"description"`
+        Parameters  []ParameterDefinition `yaml:"parameters"`
+}
+
+// ParameterDefinition represents a parameter in the YAML config
+type ParameterDefinition struct {
+        Name        string         `yaml:"name"`
+        Type        string         `yaml:"type"`
+        Required    bool           `yaml:"required"`
+        Enum        []string       `yaml:"enum,omitempty"`
+        Description string         `yaml:"description"`
+        Items       map[string]any `yaml:"items,omitempty"`
+}
+
+// LoadToolsFromYAML loads tool definitions from a YAML file
+// It returns the tools and the version of the tools.yaml file
+func LoadToolsFromYAML(filePath string, minimumVersion string) (map[string]mcp.Tool, error) <span class="cov8" title="1">{
+        data, err := os.ReadFile(filePath)
+        if err != nil </span><span class="cov8" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov8" title="1">var config ToolsConfig
+        if err := yaml.Unmarshal(data, &amp;config); err != nil </span><span class="cov8" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov8" title="1">if config.Version == "" </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("missing version in tools.yaml")
+        }</span>
+
+        <span class="cov8" title="1">if !semver.IsValid(config.Version) </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("invalid version in tools.yaml: %s", config.Version)
+        }</span>
+
+        <span class="cov8" title="1">if semver.Compare(config.Version, minimumVersion) &lt; 0 </span><span class="cov8" title="1">{
+                return nil, fmt.Errorf("tools.yaml version %s is below the minimum required version %s", config.Version, minimumVersion)
+        }</span>
+
+        <span class="cov8" title="1">return convertToolDefinitions(config.Tools), nil</span>
+}
+
+// convertToolDefinitions converts YAML tool definitions to mcp.Tool objects
+func convertToolDefinitions(defs []ToolDefinition) map[string]mcp.Tool <span class="cov8" title="1">{
+        tools := make(map[string]mcp.Tool, len(defs))
+
+        for _, def := range defs </span><span class="cov8" title="1">{
+                tool, err := convertToolDefinition(def)
+                if err != nil </span><span class="cov8" title="1">{
+                        log.Printf("skipping invalid tool definition %s: %s", def.Name, err)
+                        continue</span>
+                }
+
+                <span class="cov8" title="1">tools[def.Name] = tool</span>
+        }
+
+        <span class="cov8" title="1">return tools</span>
+}
+
+// convertToolDefinition converts a single YAML tool definition to an mcp.Tool
+func convertToolDefinition(def ToolDefinition) (mcp.Tool, error) <span class="cov8" title="1">{
+        if def.Name == "" </span><span class="cov8" title="1">{
+                return mcp.Tool{}, fmt.Errorf("tool name is required")
+        }</span>
+
+        <span class="cov8" title="1">if def.Description == "" </span><span class="cov8" title="1">{
+                return mcp.Tool{}, fmt.Errorf("tool description is required")
+        }</span>
+
+        <span class="cov8" title="1">options := []mcp.ToolOption{
+                mcp.WithDescription(def.Description),
+        }
+
+        for _, param := range def.Parameters </span><span class="cov8" title="1">{
+                options = append(options, convertParameter(param))
+        }</span>
+
+        <span class="cov8" title="1">return mcp.NewTool(def.Name, options...), nil</span>
+}
+
+// convertParameter converts a YAML parameter definition to an mcp option
+func convertParameter(param ParameterDefinition) mcp.ToolOption <span class="cov8" title="1">{
+        var options []mcp.PropertyOption
+
+        options = append(options, mcp.Description(param.Description))
+
+        if param.Required </span><span class="cov8" title="1">{
+                options = append(options, mcp.Required())
+        }</span>
+
+        <span class="cov8" title="1">if param.Enum != nil </span><span class="cov8" title="1">{
+                options = append(options, mcp.Enum(param.Enum...))
+        }</span>
+
+        <span class="cov8" title="1">if len(param.Items) &gt; 0 </span><span class="cov8" title="1">{
+                options = append(options, mcp.Items(param.Items))
+        }</span>
+
+        <span class="cov8" title="1">switch param.Type </span>{
+        case "string":<span class="cov8" title="1">
+                return mcp.WithString(param.Name, options...)</span>
+        case "number":<span class="cov8" title="1">
+                return mcp.WithNumber(param.Name, options...)</span>
+        case "boolean":<span class="cov8" title="1">
+                return mcp.WithBoolean(param.Name, options...)</span>
+        case "array":<span class="cov8" title="1">
+                return mcp.WithArray(param.Name, options...)</span>
+        case "object":<span class="cov8" title="1">
+                return mcp.WithObject(param.Name, options...)</span>
+        default:<span class="cov8" title="1">
+                // Default to string if type is unknown
+                return mcp.WithString(param.Name, options...)</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file37" style="display: none">package containers
+
+import (
+        "bytes"
+        "context"
+        "crypto/tls"
+        "encoding/json"
+        "fmt"
+        "io"
+        "net/http"
+        "time"
+
+        "github.com/docker/docker/api/types/container"
+        "github.com/docker/go-connections/nat"
+        "github.com/portainer/portainer-mcp/internal/mcp"
+        "github.com/testcontainers/testcontainers-go"
+        "github.com/testcontainers/testcontainers-go/wait"
+        // SDK imports kept for reference
+        // "github.com/go-openapi/runtime"
+        // httptransport "github.com/go-openapi/runtime/client"
+        // "github.com/go-openapi/strfmt"
+        // client "github.com/portainer/client-api-go/v2/pkg/client"
+        // "github.com/portainer/client-api-go/v2/pkg/client/auth"
+        // "github.com/portainer/client-api-go/v2/pkg/client/users"
+        // "github.com/portainer/client-api-go/v2/pkg/models"
+)
+
+const (
+        defaultPortainerImage = "portainer/portainer-ee:" + mcp.SupportedPortainerVersion
+        defaultAPIPortTCP     = "9443/tcp"
+        adminPassword         = "$2y$05$CiHrhW6R6whDVlu7Wdgl0eccb3rg1NWl/mMiO93vQiRIF1SHNFRsS" // Bcrypt hash of "adminpassword123"
+        // Timeout for the container to start and be ready to use
+        startupTimeout = time.Second * 5
+        // Timeout for the requests to the API
+        requestTimeout = time.Second * 3
+)
+
+// PortainerContainer represents a Portainer container for testing
+type PortainerContainer struct {
+        testcontainers.Container
+        APIPort  nat.Port
+        APIHost  string
+        apiToken string
+}
+
+// portainerContainerConfig holds the configuration for creating a Portainer container
+type portainerContainerConfig struct {
+        Image            string
+        BindDockerSocket bool
+}
+
+// PortainerContainerOption defines a function type for applying options to Portainer container configuration
+type PortainerContainerOption func(*portainerContainerConfig)
+
+// WithImage sets a custom Portainer image
+func WithImage(image string) PortainerContainerOption <span class="cov8" title="1">{
+        return func(cfg *portainerContainerConfig) </span><span class="cov8" title="1">{
+                cfg.Image = image
+        }</span>
+}
+
+// WithDockerSocketBind configures the container to bind mount the Docker socket
+func WithDockerSocketBind(bind bool) PortainerContainerOption <span class="cov8" title="1">{
+        return func(cfg *portainerContainerConfig) </span><span class="cov8" title="1">{
+                cfg.BindDockerSocket = bind
+        }</span>
+}
+
+// NewPortainerContainer creates and starts a new Portainer container with the specified options
+func NewPortainerContainer(ctx context.Context, opts ...PortainerContainerOption) (*PortainerContainer, error) <span class="cov8" title="1">{
+        // Default configuration
+        cfg := &amp;portainerContainerConfig{
+                Image:            defaultPortainerImage,
+                BindDockerSocket: false,
+        }
+
+        // Apply provided options
+        for _, opt := range opts </span><span class="cov8" title="1">{
+                opt(cfg)
+        }</span>
+
+        // Container request configuration
+        <span class="cov8" title="1">req := testcontainers.ContainerRequest{
+                Image:        cfg.Image,
+                ExposedPorts: []string{defaultAPIPortTCP},
+                WaitingFor: wait.ForAll(
+                        // Wait for the HTTPS server to start
+                        wait.ForLog("starting HTTPS server").
+                                WithStartupTimeout(startupTimeout),
+                        // Then wait for the API to be responsive
+                        wait.ForHTTP("/api/system/status").
+                                WithTLS(true, nil).
+                                WithAllowInsecure(true).
+                                WithPort(defaultAPIPortTCP).
+                                WithStatusCodeMatcher(
+                                        func(status int) bool </span><span class="cov8" title="1">{
+                                                return status == http.StatusOK
+                                        }</span>,
+                                ).
+                                WithStartupTimeout(startupTimeout),
+                ),
+                Cmd: []string{
+                        "--admin-password",
+                        adminPassword,
+                        "--log-level",
+                        "DEBUG",
+                },
+                HostConfigModifier: func(hostConfig *container.HostConfig) <span class="cov8" title="1">{
+                        if cfg.BindDockerSocket </span><span class="cov8" title="1">{
+                                hostConfig.Binds = append(hostConfig.Binds, "/var/run/docker.sock:/var/run/docker.sock")
+                        }</span>
+                },
+        }
+
+        // Create and start the container
+        <span class="cov8" title="1">cntr, err := testcontainers.GenericContainer(ctx, testcontainers.GenericContainerRequest{
+                ContainerRequest: req,
+                Started:          true,
+        })
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, fmt.Errorf("failed to start Portainer container: %w", err)
+        }</span>
+
+        // Get the host and port mapping
+        <span class="cov8" title="1">host, err := cntr.Host(ctx)
+        if err != nil </span><span class="cov0" title="0">{
+                cntr.Terminate(ctx) // Clean up if we fail post-start
+                return nil, fmt.Errorf("failed to get container host: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">mappedPort, err := cntr.MappedPort(ctx, nat.Port(defaultAPIPortTCP))
+        if err != nil </span><span class="cov0" title="0">{
+                cntr.Terminate(ctx) // Clean up if we fail post-start
+                return nil, fmt.Errorf("failed to get mapped port: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">pc := &amp;PortainerContainer{
+                Container: cntr,
+                APIPort:   mappedPort,
+                APIHost:   host,
+        }
+
+        // Register API token after successful container start and port mapping
+        if err := pc.registerAPIToken(); err != nil </span><span class="cov0" title="0">{
+                // Attempt to clean up the container if token registration fails
+                cntr.Terminate(ctx)
+                return nil, fmt.Errorf("failed to register API token: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">return pc, nil</span>
+}
+
+// GetAPIBaseURL returns the base URL for the Portainer API
+func (pc *PortainerContainer) GetAPIBaseURL() string <span class="cov8" title="1">{
+        return fmt.Sprintf("https://%s:%s", pc.APIHost, pc.APIPort.Port())
+}</span>
+
+// GetHostAndPort returns the host and port for the Portainer API
+func (pc *PortainerContainer) GetHostAndPort() (string, string) <span class="cov8" title="1">{
+        return pc.APIHost, pc.APIPort.Port()
+}</span>
+
+func (pc *PortainerContainer) GetAPIToken() string <span class="cov8" title="1">{
+        return pc.apiToken
+}</span>
+
+// registerAPIToken registers an API token for the admin user
+func (pc *PortainerContainer) registerAPIToken() error <span class="cov8" title="1">{
+        // SDK implementation kept as reference - doesn't work currently because of an issue with the client-api-go
+        // See: https://github.com/portainer/portainer-suite/pull/604
+        // Once this PR is merged and a new version of the client-api-go is released, we can use it again
+        /*
+                transport := httptransport.New(
+                        fmt.Sprintf("%s:%s", pc.APIHost, pc.APIPort.Port()),
+                        "/api",
+                        []string{"https"},
+                )
+
+                transport.Transport = &amp;http.Transport{
+                        TLSClientConfig: &amp;tls.Config{
+                                InsecureSkipVerify: true,
+                        },
+                }
+
+                portainerClient := client.New(transport, strfmt.Default)
+
+                username := "admin"
+                password := "adminpassword123"
+                params := auth.NewAuthenticateUserParams().WithBody(&amp;models.AuthAuthenticatePayload{
+                        Username: &amp;username,
+                        Password: &amp;password,
+                })
+
+                authResp, err := portainerClient.Auth.AuthenticateUser(params)
+                if err != nil {
+                        return fmt.Errorf("failed to authenticate user: %w", err)
+                }
+
+                token := authResp.Payload.Jwt
+
+                // Setup JWT authentication
+                jwtAuth := runtime.ClientAuthInfoWriterFunc(func(r runtime.ClientRequest, _ strfmt.Registry) error {
+                        return r.SetHeaderParam("Authorization", fmt.Sprintf("Bearer %s", token))
+                })
+                transport.DefaultAuthentication = jwtAuth
+
+                description := "test-api-key"
+                createTokenParams := users.NewUserGenerateAPIKeyParams().WithID(1).WithBody(&amp;models.UsersUserAccessTokenCreatePayload{
+                        Description: &amp;description,
+                        Password:    &amp;password,
+                })
+
+                createTokenResp, err := portainerClient.Users.UserGenerateAPIKey(createTokenParams, nil)
+                // Because of the issue with the client-api-go, this will return an error even though the API key is created
+                if err != nil {
+                        return fmt.Errorf("failed to generate API key: %w", err)
+                }
+
+                pc.apiToken = createTokenResp.Payload.RawAPIKey
+        */
+
+        // Direct HTTP implementation
+        // alternative to the SDK implementation above
+        httpClient := &amp;http.Client{
+                Timeout: requestTimeout,
+                Transport: &amp;http.Transport{
+                        TLSClientConfig: &amp;tls.Config{
+                                InsecureSkipVerify: true,
+                        },
+                },
+        }
+
+        baseURL := pc.GetAPIBaseURL()
+
+        // Step 1: Authenticate admin user
+        authPayload := map[string]string{
+                "username": "admin",
+                "password": "adminpassword123",
+        }
+        authBody, err := json.Marshal(authPayload)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to marshal auth payload: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">authReq, err := http.NewRequest(http.MethodPost, baseURL+"/api/auth", bytes.NewBuffer(authBody))
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to create auth request: %w", err)
+        }</span>
+        <span class="cov8" title="1">authReq.Header.Set("Content-Type", "application/json")
+
+        authResp, err := httpClient.Do(authReq)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to send auth request: %w", err)
+        }</span>
+        <span class="cov8" title="1">defer authResp.Body.Close()
+
+        if authResp.StatusCode != http.StatusOK </span><span class="cov0" title="0">{
+                body, _ := io.ReadAll(authResp.Body)
+                return fmt.Errorf("auth request failed with status %d: %s", authResp.StatusCode, string(body))
+        }</span>
+
+        <span class="cov8" title="1">var authResult struct {
+                Jwt string `json:"jwt"`
+        }
+        if err := json.NewDecoder(authResp.Body).Decode(&amp;authResult); err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to decode auth response: %w", err)
+        }</span>
+
+        // Step 2: Generate API key
+        <span class="cov8" title="1">apiKeyPayload := map[string]string{
+                "description": "test-api-key",
+                "password":    "adminpassword123",
+        }
+        apiKeyBody, err := json.Marshal(apiKeyPayload)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to marshal API key payload: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">apiKeyReq, err := http.NewRequest(http.MethodPost, baseURL+"/api/users/1/tokens", bytes.NewBuffer(apiKeyBody))
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to create API key request: %w", err)
+        }</span>
+        <span class="cov8" title="1">apiKeyReq.Header.Set("Content-Type", "application/json")
+        apiKeyReq.Header.Set("Authorization", "Bearer "+authResult.Jwt)
+
+        apiKeyResp, err := httpClient.Do(apiKeyReq)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to send API key request: %w", err)
+        }</span>
+        <span class="cov8" title="1">defer apiKeyResp.Body.Close()
+
+        if apiKeyResp.StatusCode != http.StatusCreated &amp;&amp; apiKeyResp.StatusCode != http.StatusOK </span><span class="cov0" title="0">{
+                body, _ := io.ReadAll(apiKeyResp.Body)
+                return fmt.Errorf("API key request failed with status %d: %s", apiKeyResp.StatusCode, string(body))
+        }</span>
+
+        <span class="cov8" title="1">var apiKeyResult struct {
+                RawAPIKey string `json:"rawAPIKey"`
+        }
+        if err := json.NewDecoder(apiKeyResp.Body).Decode(&amp;apiKeyResult); err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to decode API key response: %w", err)
+        }</span>
+
+        <span class="cov8" title="1">pc.apiToken = apiKeyResult.RawAPIKey
+        return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file38" style="display: none">package helpers
+
+import (
+        "context"
+        "fmt"
+        "testing"
+
+        "github.com/portainer/client-api-go/v2/client"
+        "github.com/portainer/portainer-mcp/internal/mcp"
+        "github.com/portainer/portainer-mcp/tests/integration/containers"
+        "github.com/stretchr/testify/require"
+)
+
+const (
+        ToolsPath = "../../internal/tooldef/tools.yaml"
+)
+
+// TestEnv holds the test environment configuration and clients
+type TestEnv struct {
+        Ctx       context.Context
+        Portainer *containers.PortainerContainer
+        RawClient *client.PortainerClient
+        MCPServer *mcp.PortainerMCPServer
+}
+
+// NewTestEnv creates a new test environment with Portainer container and clients
+func NewTestEnv(t *testing.T, opts ...containers.PortainerContainerOption) *TestEnv <span class="cov8" title="1">{
+        ctx := context.Background()
+
+        portainer, err := containers.NewPortainerContainer(ctx, opts...)
+        require.NoError(t, err, "Failed to start Portainer container")
+
+        host, port := portainer.GetHostAndPort()
+        serverURL := fmt.Sprintf("%s:%s", host, port)
+
+        rawCli := client.NewPortainerClient(
+                serverURL,
+                portainer.GetAPIToken(),
+                client.WithSkipTLSVerify(true),
+        )
+
+        mcpServer, err := mcp.NewPortainerMCPServer(serverURL, portainer.GetAPIToken(), ToolsPath)
+        require.NoError(t, err, "Failed to create MCP server")
+
+        return &amp;TestEnv{
+                Ctx:       ctx,
+                Portainer: portainer,
+                RawClient: rawCli,
+                MCPServer: mcpServer,
+        }
+}</span>
+
+// Cleanup terminates the Portainer container
+func (e *TestEnv) Cleanup(t *testing.T) <span class="cov8" title="1">{
+        if err := e.Portainer.Terminate(e.Ctx); err != nil </span><span class="cov0" title="0">{
+                t.Logf("Failed to terminate container: %v", err)
+        }</span>
+}
+</pre>
+		
+		</div>
+	</body>
+	<script>
+	(function() {
+		var files = document.getElementById('files');
+		var visible;
+		files.addEventListener('change', onChange, false);
+		function select(part) {
+			if (visible)
+				visible.style.display = 'none';
+			visible = document.getElementById(part);
+			if (!visible)
+				return;
+			files.value = part;
+			visible.style.display = 'block';
+			location.hash = part;
+		}
+		function onChange() {
+			select(files.value);
+			window.scrollTo(0, 0);
+		}
+		if (location.hash != "") {
+			select(location.hash.substr(1));
+		}
+		if (!visible) {
+			select("file0");
+		}
+	})();
+	</script>
+</html>
